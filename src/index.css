@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: 'Inter', sans-serif;
+}
+
+:root[data-theme="dark"] {
+  --bg-primary: #0B172A;
+  --bg-secondary: #102C46;
+  --text-primary: #FFFFFF;
+  --text-secondary: #F3F5F8;
+}
+
+[data-theme="light"] {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F3F5F8;
+  --text-primary: #0B172A;
+  --text-secondary: #102C46;
+}
+
+:root {
+  --bg-primary: #0B172A;
+  --bg-secondary: #102C46;
+  --text-primary: #FFFFFF;
+  --text-secondary: #F3F5F8;
+}

@@ -1,0 +1,15 @@
+# Build output
+dist/
+
+# Personal documents - keep local, don't publish to public repo
+Certificates.pdf
+Resume.pdf
+*.pdf
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+*.swp
+*.swo
